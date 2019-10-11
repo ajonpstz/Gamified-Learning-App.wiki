@@ -4,3 +4,5 @@ Our team consists of 8 members:
 * 
 
 We meet every Friday to discuss the project plans and any major changes. Our team uses XP, so here are the pair programming arrangements:
+
+
