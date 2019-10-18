@@ -40,7 +40,7 @@ Minutes of Meetings:
 **10/18 meeting:**
 
 _Members present:_
-* An, Jacob, Nick, Sam
+* An, Jacob, Nick, Sam, Brad
 
 _Things to do now:_
 * login/menus/sub-menu design
