@@ -43,10 +43,10 @@ _Members present:_
 * An, Jacob, Nick, Sam, Brad
 
 _Things to do now:_
-* login/menus/sub-menu design
-* set up server/api
-* images/resource/assets/project name/logo
-* create scheduler
+* login/menus/sub-menu design (2-3 people)
+* set up server/api (2-3 people)
+* images/resource/assets/project name/logo (1-2 people)
+* create scheduler (1-2 people)
 
 Split members into four groups to accomplish tasks
 
