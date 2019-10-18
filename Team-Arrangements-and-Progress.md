@@ -28,9 +28,13 @@ Experiences:
 * Zane
   * \_\_\_\_
 
-We meet every Friday to discuss the project plans and any major changes. Our team uses XP, so here are the pair programming arrangements:
+We meet every Friday at 3pm to discuss the project plans and any major changes. Our team uses XP, so here are the pair programming arrangements:
 
 * Samuel/Brad
 * Talha/Matt
 * Nick/An
 * Zane/Jacob
+
+Minutes of Meetings:
+
+
