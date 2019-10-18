@@ -39,11 +39,16 @@ Minutes of Meetings:
 
 **10/18 meeting:**
 
+_Members present:_
+* An, Jacob, 
+
 _Things to do now:_
 * login/menus/sub-menu design
 * set up server/api
 * images/resource/assets/project name/logo
 * create scheduler
+
+Split members into four groups to accomplish tasks
 
 _Things to do later:_
 * currency system (two types)
