@@ -12,7 +12,7 @@ Our team consists of 8 members:
 Experiences:
 
 * An
-  * ____
+  * \_\_\_\_
 * Brad
   *
 * Jacob
