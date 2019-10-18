@@ -37,4 +37,12 @@ We meet every Friday at 3pm to discuss the project plans and any major changes. 
 
 Minutes of Meetings:
 
+**10/18 meeting:**
+_Things to do now:_
+* login/menus/sub-menu design
+* set up server/api
+* images/resource/assets/project name/logo
+* create scheduler
 
+_Things to do later:_
+* currency system (two types)
