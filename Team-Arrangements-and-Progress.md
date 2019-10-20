@@ -6,7 +6,7 @@ Our team consists of 8 members:
 * Matt
 * Nick
 * Samuel
-* Talha
+* Abdulkadir Talha
 * Zane
 
 Experiences:
@@ -35,7 +35,11 @@ We meet every Friday at 3pm to discuss the project plans and any major changes. 
 * Nick/An
 * Zane/Jacob
 
-Minutes of Meetings:
+
+**10/04 meeting:**
+Minutes of the meeting: 60
+_Members present:_
+* Talha, An, Jacob, Sam, Brad
 
 **10/18 meeting:**
 
