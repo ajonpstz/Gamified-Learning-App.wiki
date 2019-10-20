@@ -37,7 +37,9 @@ We meet every Friday at 3pm to discuss the project plans and any major changes. 
 
 
 **10/04 meeting:**
+
 Minutes of the meeting: 60
+
 _Members present:_
 * Talha, An, Jacob, Sam, Brad
 
