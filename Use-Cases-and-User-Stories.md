@@ -1,3 +1,10 @@
 # Use Cases and User Stories
 
-1. 
+| Epic | User Story | Acceptance Criteria |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
