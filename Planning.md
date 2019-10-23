@@ -10,4 +10,5 @@
 | API | Player Change Password | 1 | 1 | As a player, I want to be able to change my password for signing in. |  |
 | API | Forgot Password | 2 | 2 | As a user, I want to be able to reset my password if I forget it. |  |
 | API | Player gets Questions | 1 | 3 | As a player, send me a question/activity to do and grant points if answered correct. | Menu Design | Player Update Info | 1 | 1 | As a player, I want to be able to update aspects of my user information, such as my email, username (and choose which badge is displayed? |
-| Menu Design | Player Save Credentials | 3 | 1 | As a player, I want to be able to save my credentials for future logins | Ensure the player can save credentials optionally with a toggle |
+
+# Class Diagram
