@@ -2,7 +2,7 @@
 
 | Category   | User Story Name |Priority|Story Points| User Story | Acceptance Criteria |
 |---|---|----|---|-|-|
-| Scheduling |               |||As user, I want to  |   |
+| Scheduling |               |||As user, I want to be able to add and remove tasks from my list of tasks, as well as group them by categories. | Ensure that the application allows users to: |
 | Scheduling |               |||   |
 |Menu Design |Sign In Menu|1|2|As a player, I want to be prompted with a menu to sign in (with username and password) or to sign up.|   |
 | API | Player Sign In | 1 | 2 | As a player, I want access to my account from the server upon entering my user and pass correctly. If not display text informing what was incorrect | |
