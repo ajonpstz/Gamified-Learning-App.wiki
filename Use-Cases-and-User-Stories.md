@@ -1,12 +1,10 @@
 # Use Cases and User Stories
 
-<div>
-| Epic | User Story | Acceptance Criteria |
+| Category | User Story | Acceptance Criteria |
+|---|---|---|
+| Scheduling |  |   |
+|   |   |   |
 |---|---|---|
 |   |   |   |
 |   |   |   |
 |   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-</div>
