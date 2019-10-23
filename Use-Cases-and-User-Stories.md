@@ -4,6 +4,6 @@
 |---|---|---|
 | Scheduling | As user, I want to  |   |
 | Scheduling |   |   |
-|   |   |   |
+|Menu Design |Upon opening the app, the login menu will prompt the user to sign in using their user id and password. The user will also have the opportunity to create an account.|   |
 |   |   |   |
 |   |   |   |
