@@ -2,9 +2,8 @@
 
 | Category | User Story | Acceptance Criteria |
 |---|---|---|
-| Scheduling |  |   |
-|   |   |   |
-|---|---|---|
+| Scheduling | As user, I want to  |   |
+| Scheduling |   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
