@@ -8,3 +8,4 @@
 | Menu Design | Player Sign Out | 1 | 1 | As a player, I want to be able to log off and return to the Sign In Menu. |  |
 | Menu Design | Player Change Password | 1 | 1 | As a player, I want to be able to change my password for signing in. |  |
 | Menu Design | Forgot Password | 2 | 2 | As a user, I want to be able to reset my password if I forget it. |  |
+| API | Player gets Questions | 1 | 2 | As a player, send me a question/activity to do and grant points if answered correct. |  |
