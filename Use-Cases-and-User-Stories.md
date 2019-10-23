@@ -10,4 +10,4 @@
 | API | Player Change Password | 1 | 1 | As a player, I want to be able to change my password for signing in. |  |
 | API | Forgot Password | 2 | 2 | As a user, I want to be able to reset my password if I forget it. |  |
 | API | Player gets Questions | 1 | 3 | As a player, send me a question/activity to do and grant points if answered correct. |
-| API | Player Update Info | 1 | 1 | As a player, I want to be able to update aspects of my user information, such as my email, username (and choose which badge is displayed?) |
+| API | Player Update Info | 2 | 2 | As a player, I want to be able to update aspects of my user information, such as my email, username (and choose which badge is displayed?) |
