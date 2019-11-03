@@ -48,6 +48,11 @@ _Members present:_
 _Members present:_
 * An, Jacob, Nick, Sam, Brad
 
+**11/03 meeting:**
+
+_Members present:_
+* An, Jacob, Talha, Matt
+
 _Things to do now:_
 * login/menus/sub-menu design (2-3 people) - Jacob, Samuel
 * set up server/server api (2-3 people) - An
