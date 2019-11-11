@@ -44,14 +44,19 @@ _Members present:_
 * Talha, An, Jacob, Sam, Brad
 
 **10/18 meeting:**
-
+Minutes of the meeting: 60
 _Members present:_
 * An, Jacob, Nick, Sam, Brad
 
 **11/03 meeting:**
-
+Minutes of the meeting: 30
 _Members present:_
 * An, Jacob, Talha, Matt
+
+**11/11 meeting:**
+Minutes of the meeting: 30
+_Members present:_
+* Talha, An, Nick, Zane, Samuel, Brad
 
 _Things to do now:_
 * login/menus/sub-menu design (2-3 people) - Jacob, Samuel
