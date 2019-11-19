@@ -14,7 +14,7 @@ Experiences:
 * An
   * \_\_\_\_
 * Brad
-  * \_\_\_\_
+  * knows Java basics, some experience networking. 
 * Jacob
   * \_\_\_\_
 * Matt
@@ -64,8 +64,8 @@ _Members present:_
 * Talha, An, Nick, Zane, Samuel, Brad
 
 _Things to do now:_
-* login/menus/sub-menu design (2-3 people) - Jacob, Samuel
-* set up server/server api (2-3 people) - An
+* login/menus/sub-menu design (2-3 people) - Jacob, Samuel, Brad
+* set up server/server api (2-3 people) - An, Brad
 * gather images/resource/assets/project name/logo (1-2 people) -Talha
 * create scheduler (1-2 people) - An
 
