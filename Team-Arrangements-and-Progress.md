@@ -20,7 +20,7 @@ Experiences:
 * Matt
   * \_\_\_\_
 * Nick
-  * \_\_\_\_
+  * Knows C++ and R, experience with statistical analysis and manual testing
 * Samuel
   * \_\_\_\_
 * Talha
@@ -68,7 +68,7 @@ _Things to do now:_
 * set up server/server api (2-3 people) - An, Brad
 * gather images/resource/assets/project name/logo (1-2 people) -Talha
 * Create scheduler (1-2 people) - An
-* Test (1-2 People) - Nick
+* Testing (Manual/Automated) (1-2 People) - Nick (Manual)
 * Create report
 
 Split members into four groups to accomplish tasks
