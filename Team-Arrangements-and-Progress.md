@@ -67,7 +67,9 @@ _Things to do now:_
 * login/menus/sub-menu design (2-3 people) - Jacob, Samuel, Brad
 * set up server/server api (2-3 people) - An, Brad
 * gather images/resource/assets/project name/logo (1-2 people) -Talha
-* create scheduler (1-2 people) - An
+* Create scheduler (1-2 people) - An
+* Test (1-2 People) - Nick
+* Create report
 
 Split members into four groups to accomplish tasks
 
