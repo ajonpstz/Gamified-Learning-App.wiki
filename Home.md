@@ -6,4 +6,4 @@ This wiki contains information on the app's development as well as its behaviors
 * [Planning](https://github.com/ajonpstz/Gamified-Learning-App/wiki/Planning)
 * [Team Arrangement](https://github.com/ajonpstz/Gamified-Learning-App/wiki/Team-Arrangements-and-Progress)
 
-Here is a link to our final documentation.
+[Here](https://docs.google.com/document/d/127ujYUWf8K2g8bJe_cpH-paCtDCkjOJR_mSGvGgLzUA/edit) is a link to our final documentation.
